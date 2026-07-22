@@ -4,7 +4,7 @@ sources:
 
   - name: bronze
 
-    database: main
+    database: olist_ecommerce
 
     schema: bronze
 
@@ -12,16 +12,16 @@ sources:
 
       - name: customers
 
-      - name: orders
+      # - name: orders
 
-      - name: order_items
+      # - name: order_items
 
-      - name: products
+      # - name: products
 
-      - name: sellers
+      # - name: sellers
 
-      - name: order_payments
+      # - name: order_payments
 
-      - name: order_reviews
+      # - name: order_reviews
 
-      - name: geolocation
+      # - name: geolocation
