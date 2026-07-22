@@ -1,0 +1,27 @@
+version: 2
+
+sources:
+
+  - name: bronze
+
+    database: main
+
+    schema: bronze
+
+    tables:
+
+      - name: customers
+
+      - name: orders
+
+      - name: order_items
+
+      - name: products
+
+      - name: sellers
+
+      - name: order_payments
+
+      - name: order_reviews
+
+      - name: geolocation
