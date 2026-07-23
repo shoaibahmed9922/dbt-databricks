@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  
+  - name: dim_customers
+    description: "Customer dimension"
+
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+  
+  - name: dim_geolocation
+    description: "Dimension table containing Brazilian ZIP code locations."
+
+    columns:
+      - name: zip_code_prefix
+        description: "Brazilian ZIP code prefix"
+
+        tests:
+          - not_null
+
+      - name: city
+        description: "City name"
+
+        tests:
+          - not_null
+
+      - name: state
+        description: "Brazilian state abbreviation"
+
+        tests:
+          - not_null
+
+      - name: latitude
+        description: "Average latitude"
+
+      - name: longitude
+        description: "Average longitude"
